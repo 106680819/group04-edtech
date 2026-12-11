@@ -9,7 +9,7 @@
             <a href="track.php">Track my application</a> | <a href="login.php">Manager login</a>
         </p>
         <p class="small">&copy; 2026 Bayloom. COS10026 Web Technology Project.</p>
-        <p class="small">Generative AI (ChatGPT and Claude) was used to help with the layout, styling and PHP code. Every member has reviewed the code and can explain their part.</p>
+        <p class="small">Generative AI assistance was used in this project.</p>
     </footer>
 </body>
 </html>
