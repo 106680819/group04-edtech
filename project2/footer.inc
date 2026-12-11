@@ -4,7 +4,7 @@
         <p>Educational Technology</p>
         <p>
             <a href="https://joud-khalal.atlassian.net/browse/SCRUM-10">Jira</a> |
-            <a href="https://github.com/106680819/group04-edtech">GitHub</a> |
+            <a href="https://github.com/106680819/group04-edtech/tree/main/project2">GitHub</a> |
             <a href="mailto:careers@bayloom.com.au">Email Bayloom</a> |
             <a href="track.php">Track my application</a> | <a href="login.php">Manager login</a>
         </p>
